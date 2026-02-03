@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Game Dev & 3D Artist</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">PORTFOLIO<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#projects">Proyek</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="reveal">Game Developer & <span class="accent">3D Artist</span></h1>
+            <p class="reveal">Membangun pengalaman interaktif melalui kode dan visual 3D.</p>
+            <div class="hero-btns reveal">
+                <a href="#projects" class="btn primary">
+                    <i class="fas fa-gamepad"></i> Lihat Portofolio
+                </a>
+                <a href="#contact" class="btn secondary">Hubungi Saya</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="container">
+        <h2 class="section-title">Tentang Saya</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>
+                    Saya seorang mahasiswa <strong>Teknik Informatika</strong> yang berfokus pada
+                    <strong>Game Development</strong>. Saya tidak hanya menulis kode, tetapi juga
+                    mendesain aset 3D secara mandiri menggunakan Blender untuk memastikan performa
+                    dan visual berjalan selaras.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills-section">
+        <div class="container">
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Programming</h3>
+                    <ul>
+                        <li>C# (Unity)</li>
+                        <li>C++ / Blueprint (UE5)</li>
+                        <li>Gameplay Programming</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-cube"></i>
+                    <h3>3D Creation</h3>
+                    <ul>
+                        <li>Blender Modeling</li>
+                        <li>Low-poly Optimization</li>
+                        <li>PBR Texturing</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-rocket"></i>
+                    <h3>Tools</h3>
+                    <ul>
+                        <li>Git / Version Control</li>
+                        <li>Substance Painter</li>
+                        <li>Figma (UI/UX)</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS (UPDATED) -->
+    <section id="projects" class="container">
+        <h2 class="section-title">Featured Projects</h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card reveal" onclick="openPreview('game1')">
+                <div class="project-img"
+                    style="background: url('https://via.placeholder.com/400x250/1a1a1a/00d4ff?text=Game+Play') center/cover;">
+                    <div class="overlay-icon">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>3D Action Game Prototype</h3>
+                    <div class="tags">
+                        <span>Unity</span>
+                        <span>C#</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card reveal" onclick="openPreview('asset1')">
+                <div class="project-img"
+                    style="background: url('https://via.placeholder.com/400x250/1a1a1a/00d4ff?text=3D+Model') center/cover;">
+                    <div class="overlay-icon">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Military Vehicle Asset</h3>
+                    <div class="tags">
+                        <span>Blender</span>
+                        <span>PBR</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Mari Berkolaborasi</h2>
+            <p>Tertarik diskusi proyek game atau ingin melihat karya saya?</p>
+
+            <div class="contact-links">
+                <a href="mailto:your@email.com">
+                    <i class="fas fa-envelope"></i> Email
+                </a>
+                <a href="#">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="#">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+            </div>
+
+            <a href="#" class="btn primary">📬 Hubungi Saya</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 — Portfolio | Mahasiswa Teknik Informatika</p>
+    </footer>
+
+    <!-- MODAL (NEW) -->
+    <div id="portfolioModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closePreview()">&times;</span>
+            <div id="modalBody">
+                <!-- Konten diisi via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
